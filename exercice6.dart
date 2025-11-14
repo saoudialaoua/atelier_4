@@ -12,3 +12,13 @@ class connectable {
       print("serveurapi: deconnexion reussie ");
     }
 }
+class baseDeDonnees implements connectable {
+  @override
+  void connecter(String utilisateur) {
+    print("baseDeDonnees: cnx de $utilisateur ");
+  }
+  @override
+  void deconnecter() {
+    print("baseDeDonnees: ddeconnecter ");
+  }
+}
