@@ -9,17 +9,27 @@ class livre {
   void afficherinfos() {
     print("Titre: $titre, Auteur: $auteur, Pages: $_pages");
   }
+
   static void afficherTotalLivres() {
     print("Total de livres creer : $totalLivres");
+  }
+}
+
+class Roman extends livre {
+  String genre;
+  Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+
+  void affcherRoman() {
+    print("Roman: $titre, Auteur: $auteur, Genre: $genre");
+  }
 }
 
 void main() {
-  var L1 = livre("Lla coline oublier", "le fils du pauvre");
-  var L2 = livre("1987", "MOULOUD FARAOUN");
-
-  L2.afficherinfos();
-  L2.afficherinfos();
+  var L1 = livre("MOULOUD ", "FARAOUN");
+  var r2 = Roman("fils du pauvre", "mouloud faraoun", "drame");
+  var r3 = Roman("lanniverasire", "", "romantique");
+  L1.afficherinfos();
+  r2.afficherinfos();
+  r3.afficherinfos();
+  livre.afficherTotalLivres();
 }
-
-
-
