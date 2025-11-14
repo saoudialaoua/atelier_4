@@ -12,6 +12,7 @@ class connectable {
       print("serveurapi: deconnexion reussie ");
     }
 }
+
 class baseDeDonnees implements connectable {
   @override
   void connecter(String utilisateur) {
@@ -19,6 +20,17 @@ class baseDeDonnees implements connectable {
   }
   @override
   void deconnecter() {
-    print("baseDeDonnees: ddeconnecter ");
+    print("baseDeDonnees: deconnecter ");
+  }
+}
+
+void main() {
+  list<connectable> services = [
+    serveurapi(),
+    baseDeDonnees(),
+  ];
+  for (var s in services) {
+    s.connecter("admin");
+    s.deconnecter();
   }
 }
