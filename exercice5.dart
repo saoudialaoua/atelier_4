@@ -13,3 +13,13 @@ class cercle extends forme {
     return 3.14 * rayon * rayon;
   }
 }
+
+class rectangle extends forme {
+  final double largeur;
+  final double longueur;
+  rectangle(this.largeur, this.longueur);
+  @override
+  double calulerAire() {
+    return largeur * longueur;
+  }
+}
