@@ -23,3 +23,12 @@ class rectangle extends forme {
     return largeur * longueur;
   }
 }
+
+void main() {
+  var c = cercle(4);
+  var r = rectangle(5, 3);
+  c.affichermessage();
+  print("Aire du cercle : ${c.calulerAire()}");
+  r.affichermessage();
+  print("Aire du rectangle : ${r.calulerAire()}");
+}
